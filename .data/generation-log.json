@@ -1,7 +1,7 @@
 [
   {
-    "timestamp": "2026-12-01T15:26:07.477Z",
-    "date": "2026-12-01",
+    "timestamp": "2026-12-02T21:03:05.531Z",
+    "date": "2026-12-02",
     "platforms": {
       "amazon": {
         "raw": 30,
@@ -37,7 +37,7 @@
       }
     },
     "total": 153,
-    "durationMs": 2720,
+    "durationMs": 2822,
     "source": "scheduled",
     "llmUsed": true
   }
