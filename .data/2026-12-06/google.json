@@ -1,0 +1,467 @@
+[
+  {
+    "id": "gg-1796540043388-8-o7qpgt",
+    "platform": "google",
+    "title": "京东PLUS会员年卡 京豆+免邮+专属价",
+    "price": 30.63,
+    "originalPrice": 36.14,
+    "commissionRate": 4.91,
+    "salesVolume": 24460,
+    "rating": 4.84,
+    "reviewCount": 16636,
+    "category": "会员点卡",
+    "imageUrl": "https://picsum.photos/seed/gg8membershipcard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 64.08,
+    "expectedRevenue": 1.5,
+    "aiCopy": "爆款推荐｜会员点卡好物，佣金4.91%，预期收益$1.5",
+    "aiTags": [
+      "google",
+      "会员点卡",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+24460销量，转化预期佳",
+    "directionId": "membership-cards"
+  },
+  {
+    "id": "gg-1796540043388-10-k48pbl",
+    "platform": "google",
+    "title": "UI/UX设计师就业班 Figma+作品集",
+    "price": 276.04,
+    "originalPrice": 345.05,
+    "commissionRate": 3.87,
+    "salesVolume": 1944,
+    "rating": 4.88,
+    "reviewCount": 7085,
+    "category": "在线课程",
+    "imageUrl": "https://picsum.photos/seed/gg10designcourse/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 63.52,
+    "expectedRevenue": 10.68,
+    "aiCopy": "爆款推荐｜在线课程好物，佣金3.87%，预期收益$10.68",
+    "aiTags": [
+      "google",
+      "在线课程",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1944销量，转化预期佳",
+    "directionId": "online-courses"
+  },
+  {
+    "id": "gg-1796540043388-20-hbdh2b",
+    "platform": "google",
+    "title": "中国移动流量包 30GB月包 全国通用",
+    "price": 5.83,
+    "originalPrice": 6.7,
+    "commissionRate": 5.53,
+    "salesVolume": 49690,
+    "rating": 4.88,
+    "reviewCount": 47090,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg20dataplan/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 63.42,
+    "expectedRevenue": 0.32,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金5.53%，预期收益$0.32",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+49690销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1796540043388-13-gk7rgg",
+    "platform": "google",
+    "title": "京东PLUS会员年卡 京豆+免邮+专属价",
+    "price": 25.25,
+    "originalPrice": 30.81,
+    "commissionRate": 5.14,
+    "salesVolume": 13944,
+    "rating": 4.92,
+    "reviewCount": 55292,
+    "category": "会员点卡",
+    "imageUrl": "https://picsum.photos/seed/gg13membershipcard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 62.1,
+    "expectedRevenue": 1.3,
+    "aiCopy": "爆款推荐｜会员点卡好物，佣金5.14%，预期收益$1.3",
+    "aiTags": [
+      "google",
+      "会员点卡",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+13944销量，转化预期佳",
+    "directionId": "membership-cards"
+  },
+  {
+    "id": "gg-1796540043388-15-dh1u4o",
+    "platform": "google",
+    "title": "Notion Plus个人版 年订阅 笔记知识库",
+    "price": 48.4,
+    "originalPrice": 57.11,
+    "commissionRate": 6.8,
+    "salesVolume": 3767,
+    "rating": 4.82,
+    "reviewCount": 5259,
+    "category": "SaaS服务",
+    "imageUrl": "https://picsum.photos/seed/gg15notessaas/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 60.3,
+    "expectedRevenue": 3.29,
+    "aiCopy": "爆款推荐｜SaaS服务好物，佣金6.8%，预期收益$3.29",
+    "aiTags": [
+      "google",
+      "SaaS服务",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3767销量，转化预期佳",
+    "directionId": "saas-services"
+  },
+  {
+    "id": "gg-1796540043388-23-286ow9",
+    "platform": "google",
+    "title": "玻尿酸保湿精华液 烟酰胺提亮 30ml",
+    "price": 35.11,
+    "originalPrice": 42.48,
+    "commissionRate": 5.46,
+    "salesVolume": 6635,
+    "rating": 4.71,
+    "reviewCount": 9578,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg23serumskincare/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.71,
+    "expectedRevenue": 1.92,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金5.46%，预期收益$1.92",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+6635销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1796540043388-6-g4zs57",
+    "platform": "google",
+    "title": "破壁机家用静音 加热多功能辅食料理",
+    "price": 108.81,
+    "originalPrice": 122.96,
+    "commissionRate": 6.79,
+    "salesVolume": 1852,
+    "rating": 4.45,
+    "reviewCount": 1980,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg6blenderkitchen/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.48,
+    "expectedRevenue": 7.39,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金6.79%，预期收益$7.39",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1852销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1796540043388-3-h2dx0r",
+    "platform": "google",
+    "title": "氨基酸洁面乳 温和清洁 控油祛痘 100g",
+    "price": 14.57,
+    "originalPrice": 17.05,
+    "commissionRate": 4.62,
+    "salesVolume": 8952,
+    "rating": 4.89,
+    "reviewCount": 8035,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg3facialcleanser/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.74,
+    "expectedRevenue": 0.67,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金4.62%，预期收益$0.67",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+8952销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1796540043388-16-5em1fs",
+    "platform": "google",
+    "title": "Notion Plus个人版 年订阅 笔记知识库",
+    "price": 58.4,
+    "originalPrice": 75.34,
+    "commissionRate": 4.13,
+    "salesVolume": 3449,
+    "rating": 4.77,
+    "reviewCount": 2544,
+    "category": "SaaS服务",
+    "imageUrl": "https://picsum.photos/seed/gg16notessaas/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.55,
+    "expectedRevenue": 2.41,
+    "aiCopy": "爆款推荐｜SaaS服务好物，佣金4.13%，预期收益$2.41",
+    "aiTags": [
+      "google",
+      "SaaS服务",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3449销量，转化预期佳",
+    "directionId": "saas-services"
+  },
+  {
+    "id": "gg-1796540043387-0-3q6wna",
+    "platform": "google",
+    "title": "空气炸锅家用无油 5.5L大容量 智能预设菜单",
+    "price": 70.83,
+    "originalPrice": 91.37,
+    "commissionRate": 5.08,
+    "salesVolume": 1858,
+    "rating": 4.88,
+    "reviewCount": 1632,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg0airfryer/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.51,
+    "expectedRevenue": 3.6,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金5.08%，预期收益$3.6",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1858销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1796540043387-2-0zgexx",
+    "platform": "google",
+    "title": "福昕PDF编辑器高级版 永久授权 商务办公",
+    "price": 84.23,
+    "originalPrice": 103.6,
+    "commissionRate": 4.02,
+    "salesVolume": 3062,
+    "rating": 4.58,
+    "reviewCount": 3799,
+    "category": "软件工具",
+    "imageUrl": "https://picsum.photos/seed/gg2pdfeditor/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.5,
+    "expectedRevenue": 3.39,
+    "aiCopy": "爆款推荐｜软件工具好物，佣金4.02%，预期收益$3.39",
+    "aiTags": [
+      "google",
+      "软件工具",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3062销量，转化预期佳",
+    "directionId": "software-tools"
+  },
+  {
+    "id": "gg-1796540043388-12-a9udng",
+    "platform": "google",
+    "title": "破壁机家用静音 加热多功能辅食料理",
+    "price": 110.2,
+    "originalPrice": 134.44,
+    "commissionRate": 5.05,
+    "salesVolume": 1788,
+    "rating": 4.53,
+    "reviewCount": 1248,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg12blenderkitchen/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.48,
+    "expectedRevenue": 5.57,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金5.05%，预期收益$5.57",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1788销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1796540043387-1-m2bdi7",
+    "platform": "google",
+    "title": "4K高清投影仪 家庭影院 智能自动对焦",
+    "price": 333.13,
+    "originalPrice": 386.43,
+    "commissionRate": 4.94,
+    "salesVolume": 357,
+    "rating": 4.62,
+    "reviewCount": 479,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg1projector4k/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.44,
+    "expectedRevenue": 16.46,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金4.94%，预期收益$16.46",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+357销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1796540043388-19-st48m2",
+    "platform": "google",
+    "title": "氨基酸洁面乳 温和清洁 控油祛痘 100g",
+    "price": 12.36,
+    "originalPrice": 14.96,
+    "commissionRate": 5.14,
+    "salesVolume": 8191,
+    "rating": 4.87,
+    "reviewCount": 16341,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg19facialcleanser/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.24,
+    "expectedRevenue": 0.64,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金5.14%，预期收益$0.64",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+8191销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1796540043388-9-hxwapc",
+    "platform": "google",
+    "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+    "price": 40.63,
+    "originalPrice": 46.32,
+    "commissionRate": 3.55,
+    "salesVolume": 4824,
+    "rating": 4.78,
+    "reviewCount": 5436,
+    "category": "母婴玩具",
+    "imageUrl": "https://picsum.photos/seed/gg9babydiapers/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.02,
+    "expectedRevenue": 1.44,
+    "aiCopy": "爆款推荐｜母婴玩具好物，佣金3.55%，预期收益$1.44",
+    "aiTags": [
+      "google",
+      "母婴玩具",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4824销量，转化预期佳",
+    "directionId": "mother-baby"
+  }
+]
