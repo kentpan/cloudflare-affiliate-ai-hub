@@ -1,0 +1,467 @@
+[
+  {
+    "id": "gg-1797741036260-17-wfhql4",
+    "platform": "google",
+    "title": "UI/UX设计师就业班 Figma+作品集",
+    "price": 229.13,
+    "originalPrice": 258.92,
+    "commissionRate": 5.34,
+    "salesVolume": 3506,
+    "rating": 4.71,
+    "reviewCount": 1198,
+    "category": "在线课程",
+    "imageUrl": "https://picsum.photos/seed/gg17designcourse/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 65.37,
+    "expectedRevenue": 12.24,
+    "aiCopy": "爆款推荐｜在线课程好物，佣金5.34%，预期收益$12.24",
+    "aiTags": [
+      "google",
+      "在线课程",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3506销量，转化预期佳",
+    "directionId": "online-courses"
+  },
+  {
+    "id": "gg-1797741036260-11-rrjlik",
+    "platform": "google",
+    "title": "Q币充值100个 QQ钱包即时到账",
+    "price": 22.22,
+    "originalPrice": 26.22,
+    "commissionRate": 4.97,
+    "salesVolume": 25238,
+    "rating": 4.76,
+    "reviewCount": 38848,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg11qcoin/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 62.88,
+    "expectedRevenue": 1.1,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金4.97%，预期收益$1.1",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+25238销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1797741036260-8-q8l7lx",
+    "platform": "google",
+    "title": "4K视频素材包200GB 短视频剪辑商用授权",
+    "price": 53.57,
+    "originalPrice": 65.89,
+    "commissionRate": 5.92,
+    "salesVolume": 4433,
+    "rating": 4.85,
+    "reviewCount": 3734,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg8videofootage/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 60.87,
+    "expectedRevenue": 3.17,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金5.92%，预期收益$3.17",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4433销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1797741036260-3-x90qrn",
+    "platform": "google",
+    "title": "Notion Plus个人版 年订阅 笔记知识库",
+    "price": 52,
+    "originalPrice": 57.2,
+    "commissionRate": 5.83,
+    "salesVolume": 3904,
+    "rating": 4.87,
+    "reviewCount": 3854,
+    "category": "SaaS服务",
+    "imageUrl": "https://picsum.photos/seed/gg3notessaas/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 60.35,
+    "expectedRevenue": 3.03,
+    "aiCopy": "爆款推荐｜SaaS服务好物，佣金5.83%，预期收益$3.03",
+    "aiTags": [
+      "google",
+      "SaaS服务",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3904销量，转化预期佳",
+    "directionId": "saas-services"
+  },
+  {
+    "id": "gg-1797741036260-20-kpm36n",
+    "platform": "google",
+    "title": "坚果零食大礼包 每日坚果 混合装30包",
+    "price": 19.65,
+    "originalPrice": 22.01,
+    "commissionRate": 6.75,
+    "salesVolume": 7169,
+    "rating": 4.87,
+    "reviewCount": 8378,
+    "category": "食品保健",
+    "imageUrl": "https://picsum.photos/seed/gg20mixednutssnack/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.6,
+    "expectedRevenue": 1.33,
+    "aiCopy": "爆款推荐｜食品保健好物，佣金6.75%，预期收益$1.33",
+    "aiTags": [
+      "google",
+      "食品保健",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+7169销量，转化预期佳",
+    "directionId": "food-health"
+  },
+  {
+    "id": "gg-1797741036260-4-izcoai",
+    "platform": "google",
+    "title": "破壁机家用静音 加热多功能辅食料理",
+    "price": 84.55,
+    "originalPrice": 98.92,
+    "commissionRate": 5.72,
+    "salesVolume": 1836,
+    "rating": 4.63,
+    "reviewCount": 2211,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg4blenderkitchen/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.46,
+    "expectedRevenue": 4.84,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金5.72%，预期收益$4.84",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1836销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1797741036260-23-ypf4pl",
+    "platform": "google",
+    "title": "PPT模板大全10000套 商务汇报教育通用",
+    "price": 11.12,
+    "originalPrice": 13.34,
+    "commissionRate": 3.67,
+    "salesVolume": 17419,
+    "rating": 4.51,
+    "reviewCount": 32667,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg23ppttemplate/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.27,
+    "expectedRevenue": 0.41,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金3.67%，预期收益$0.41",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+17419销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1797741036260-1-y57qki",
+    "platform": "google",
+    "title": "益生菌粉冲剂 肠道调理 30袋装",
+    "price": 25.98,
+    "originalPrice": 33.51,
+    "commissionRate": 5.78,
+    "salesVolume": 3758,
+    "rating": 4.62,
+    "reviewCount": 1698,
+    "category": "食品保健",
+    "imageUrl": "https://picsum.photos/seed/gg1probioticpowder/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.48,
+    "expectedRevenue": 1.5,
+    "aiCopy": "爆款推荐｜食品保健好物，佣金5.78%，预期收益$1.5",
+    "aiTags": [
+      "google",
+      "食品保健",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3758销量，转化预期佳",
+    "directionId": "food-health"
+  },
+  {
+    "id": "gg-1797741036260-14-a6rzrk",
+    "platform": "google",
+    "title": "机械键盘客制化 热插拔 RGB 三模无线",
+    "price": 81.04,
+    "originalPrice": 90.76,
+    "commissionRate": 5.7,
+    "salesVolume": 1008,
+    "rating": 4.66,
+    "reviewCount": 596,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg14mechanicalkeyboard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.33,
+    "expectedRevenue": 4.62,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金5.7%，预期收益$4.62",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1008销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1797741036260-5-k52x8v",
+    "platform": "google",
+    "title": "无线降噪蓝牙耳机 头戴式 Hi-Res 高保真音质",
+    "price": 56.48,
+    "originalPrice": 64.39,
+    "commissionRate": 6.7,
+    "salesVolume": 1475,
+    "rating": 4.52,
+    "reviewCount": 4595,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg5wirelessheadphones/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.11,
+    "expectedRevenue": 3.78,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金6.7%，预期收益$3.78",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1475销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1797741036260-24-50wn6y",
+    "platform": "google",
+    "title": "运动跑步鞋男 透气减震 轻量网面",
+    "price": 53.43,
+    "originalPrice": 65.72,
+    "commissionRate": 4.05,
+    "salesVolume": 1927,
+    "rating": 4.76,
+    "reviewCount": 5023,
+    "category": "服饰箱包",
+    "imageUrl": "https://picsum.photos/seed/gg24runningshoes/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.08,
+    "expectedRevenue": 2.16,
+    "aiCopy": "爆款推荐｜服饰箱包好物，佣金4.05%，预期收益$2.16",
+    "aiTags": [
+      "google",
+      "服饰箱包",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1927销量，转化预期佳",
+    "directionId": "sports-fitness"
+  },
+  {
+    "id": "gg-1797741036260-21-agpxhx",
+    "platform": "google",
+    "title": "便携式榨汁机 USB充电 随行杯果汁机",
+    "price": 21.73,
+    "originalPrice": 25.21,
+    "commissionRate": 5.26,
+    "salesVolume": 4672,
+    "rating": 4.54,
+    "reviewCount": 1621,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg21portablejuicer/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.02,
+    "expectedRevenue": 1.14,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金5.26%，预期收益$1.14",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4672销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1797741036260-12-tdxahk",
+    "platform": "google",
+    "title": "Kindle电子书畅销榜合集 1000本精装",
+    "price": 20.49,
+    "originalPrice": 24.79,
+    "commissionRate": 4.61,
+    "salesVolume": 4232,
+    "rating": 4.65,
+    "reviewCount": 16820,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg12ebook/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 55.72,
+    "expectedRevenue": 0.94,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金4.61%，预期收益$0.94",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4232销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1797741036260-13-00sz8x",
+    "platform": "google",
+    "title": "XMind思维导图Pro 季卡 头脑风暴利器",
+    "price": 16.44,
+    "originalPrice": 19.73,
+    "commissionRate": 3.64,
+    "salesVolume": 4197,
+    "rating": 4.82,
+    "reviewCount": 7404,
+    "category": "软件工具",
+    "imageUrl": "https://picsum.photos/seed/gg13mindmapsoftware/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 55.53,
+    "expectedRevenue": 0.6,
+    "aiCopy": "爆款推荐｜软件工具好物，佣金3.64%，预期收益$0.6",
+    "aiTags": [
+      "google",
+      "软件工具",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4197销量，转化预期佳",
+    "directionId": "software-tools"
+  },
+  {
+    "id": "gg-1797741036260-6-l5jbfv",
+    "platform": "google",
+    "title": "益生菌粉冲剂 肠道调理 30袋装",
+    "price": 24.55,
+    "originalPrice": 29.46,
+    "commissionRate": 4.93,
+    "salesVolume": 2588,
+    "rating": 4.63,
+    "reviewCount": 6772,
+    "category": "食品保健",
+    "imageUrl": "https://picsum.photos/seed/gg6probioticpowder/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 54.59,
+    "expectedRevenue": 1.21,
+    "aiCopy": "爆款推荐｜食品保健好物，佣金4.93%，预期收益$1.21",
+    "aiTags": [
+      "google",
+      "食品保健",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+2588销量，转化预期佳",
+    "directionId": "food-health"
+  }
+]
