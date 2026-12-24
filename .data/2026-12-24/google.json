@@ -1,0 +1,467 @@
+[
+  {
+    "id": "gg-1798090776573-24-cwpdih",
+    "platform": "google",
+    "title": "京东E卡500元 自用送礼皆宜 不记名",
+    "price": 79.86,
+    "originalPrice": 89.44,
+    "commissionRate": 4.86,
+    "salesVolume": 11842,
+    "rating": 4.89,
+    "reviewCount": 5293,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg24giftcard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 65.3,
+    "expectedRevenue": 3.88,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金4.86%，预期收益$3.88",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+11842销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1798090776573-21-2e6vr1",
+    "platform": "google",
+    "title": "淘宝88VIP年卡 优酷+虾米+饿了么",
+    "price": 17.6,
+    "originalPrice": 22.53,
+    "commissionRate": 4.74,
+    "salesVolume": 23366,
+    "rating": 4.84,
+    "reviewCount": 37190,
+    "category": "会员点卡",
+    "imageUrl": "https://picsum.photos/seed/gg21vipmembership/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 62.3,
+    "expectedRevenue": 0.83,
+    "aiCopy": "爆款推荐｜会员点卡好物，佣金4.74%，预期收益$0.83",
+    "aiTags": [
+      "google",
+      "会员点卡",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+23366销量，转化预期佳",
+    "directionId": "membership-cards"
+  },
+  {
+    "id": "gg-1798090776573-2-kqb27r",
+    "platform": "google",
+    "title": "空气炸锅家用无油 5.5L大容量 智能预设菜单",
+    "price": 68.54,
+    "originalPrice": 84.99,
+    "commissionRate": 6.22,
+    "salesVolume": 3574,
+    "rating": 4.79,
+    "reviewCount": 2645,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg2airfryer/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 61.03,
+    "expectedRevenue": 4.26,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金6.22%，预期收益$4.26",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3574销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1798090776573-18-gzwj0k",
+    "platform": "google",
+    "title": "京东PLUS会员年卡 京豆+免邮+专属价",
+    "price": 32.28,
+    "originalPrice": 37.44,
+    "commissionRate": 4.78,
+    "salesVolume": 6443,
+    "rating": 4.98,
+    "reviewCount": 52438,
+    "category": "会员点卡",
+    "imageUrl": "https://picsum.photos/seed/gg18membershipcard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 60.23,
+    "expectedRevenue": 1.54,
+    "aiCopy": "爆款推荐｜会员点卡好物，佣金4.78%，预期收益$1.54",
+    "aiTags": [
+      "google",
+      "会员点卡",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+6443销量，转化预期佳",
+    "directionId": "membership-cards"
+  },
+  {
+    "id": "gg-1798090776573-22-ojm0lb",
+    "platform": "google",
+    "title": "Kindle电子书畅销榜合集 1000本精装",
+    "price": 19.39,
+    "originalPrice": 24.63,
+    "commissionRate": 6.9,
+    "salesVolume": 6146,
+    "rating": 4.74,
+    "reviewCount": 6634,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg22ebook/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.44,
+    "expectedRevenue": 1.34,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金6.9%，预期收益$1.34",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+6146销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1798090776573-5-h6gsal",
+    "platform": "google",
+    "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+    "price": 91.8,
+    "originalPrice": 104.65,
+    "commissionRate": 5.06,
+    "salesVolume": 1726,
+    "rating": 4.67,
+    "reviewCount": 2858,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg5smartwatch/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.27,
+    "expectedRevenue": 4.65,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金5.06%，预期收益$4.65",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1726销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1798090776573-16-82726q",
+    "platform": "google",
+    "title": "商用字体合集500款 设计师必备版权无忧",
+    "price": 34.01,
+    "originalPrice": 41.49,
+    "commissionRate": 3.39,
+    "salesVolume": 5048,
+    "rating": 4.85,
+    "reviewCount": 7330,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg16fontdesign/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.86,
+    "expectedRevenue": 1.15,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金3.39%，预期收益$1.15",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+5048销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1798090776573-8-zophr2",
+    "platform": "google",
+    "title": "玻尿酸保湿精华液 烟酰胺提亮 30ml",
+    "price": 28.49,
+    "originalPrice": 36.75,
+    "commissionRate": 6.37,
+    "salesVolume": 4495,
+    "rating": 4.61,
+    "reviewCount": 13163,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg8serumskincare/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.66,
+    "expectedRevenue": 1.81,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金6.37%，预期收益$1.81",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4495销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1798090776573-19-w1m7to",
+    "platform": "google",
+    "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+    "price": 36.48,
+    "originalPrice": 44.51,
+    "commissionRate": 3.72,
+    "salesVolume": 4189,
+    "rating": 4.82,
+    "reviewCount": 5458,
+    "category": "母婴玩具",
+    "imageUrl": "https://picsum.photos/seed/gg19babydiapers/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.55,
+    "expectedRevenue": 1.36,
+    "aiCopy": "爆款推荐｜母婴玩具好物，佣金3.72%，预期收益$1.36",
+    "aiTags": [
+      "google",
+      "母婴玩具",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+4189销量，转化预期佳",
+    "directionId": "mother-baby"
+  },
+  {
+    "id": "gg-1798090776573-7-5emu51",
+    "platform": "google",
+    "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+    "price": 94.35,
+    "originalPrice": 115.11,
+    "commissionRate": 6.13,
+    "salesVolume": 1365,
+    "rating": 4.44,
+    "reviewCount": 2691,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg7smartwatch/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.26,
+    "expectedRevenue": 5.78,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金6.13%，预期收益$5.78",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1365销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1798090776573-3-wfomu6",
+    "platform": "google",
+    "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+    "price": 78.41,
+    "originalPrice": 90.17,
+    "commissionRate": 5.58,
+    "salesVolume": 1429,
+    "rating": 4.56,
+    "reviewCount": 1388,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg3smartwatch/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.81,
+    "expectedRevenue": 4.38,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金5.58%，预期收益$4.38",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1429销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1798090776573-13-oe5nzk",
+    "platform": "google",
+    "title": "机械键盘客制化 热插拔 RGB 三模无线",
+    "price": 75.1,
+    "originalPrice": 89.37,
+    "commissionRate": 6.8,
+    "salesVolume": 1154,
+    "rating": 4.56,
+    "reviewCount": 1876,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg13mechanicalkeyboard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.73,
+    "expectedRevenue": 5.11,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金6.8%，预期收益$5.11",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1154销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1798090776573-4-ac5vtk",
+    "platform": "google",
+    "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+    "price": 84.15,
+    "originalPrice": 93.41,
+    "commissionRate": 3.99,
+    "salesVolume": 1266,
+    "rating": 4.75,
+    "reviewCount": 2847,
+    "category": "数码电子",
+    "imageUrl": "https://picsum.photos/seed/gg4smartwatch/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.25,
+    "expectedRevenue": 3.36,
+    "aiCopy": "爆款推荐｜数码电子好物，佣金3.99%，预期收益$3.36",
+    "aiTags": [
+      "google",
+      "数码电子",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1266销量，转化预期佳",
+    "directionId": "digital-electronics"
+  },
+  {
+    "id": "gg-1798090776573-12-em1gnu",
+    "platform": "google",
+    "title": "商用字体合集500款 设计师必备版权无忧",
+    "price": 32.46,
+    "originalPrice": 37.65,
+    "commissionRate": 4.77,
+    "salesVolume": 2672,
+    "rating": 4.68,
+    "reviewCount": 6935,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg12fontdesign/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 55.69,
+    "expectedRevenue": 1.55,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金4.77%，预期收益$1.55",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+2672销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1798090776573-11-3o0k4d",
+    "platform": "google",
+    "title": "PPT模板大全10000套 商务汇报教育通用",
+    "price": 13.7,
+    "originalPrice": 15.07,
+    "commissionRate": 4.8,
+    "salesVolume": 5306,
+    "rating": 4.6,
+    "reviewCount": 20524,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg11ppttemplate/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 55.44,
+    "expectedRevenue": 0.66,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金4.8%，预期收益$0.66",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+5306销量，转化预期佳",
+    "directionId": "digital-content"
+  }
+]

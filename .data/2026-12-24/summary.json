@@ -1,0 +1,835 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:39:37.882Z",
+  "platforms": {
+    "amazon": {
+      "count": 18,
+      "avgCommission": 25.26,
+      "topCategory": "数字内容",
+      "avgScore": 77.24,
+      "totalExpectedRevenue": 321.98
+    },
+    "taobao": {
+      "count": 24,
+      "avgCommission": 27.03,
+      "topCategory": "会员点卡",
+      "avgScore": 86.74,
+      "totalExpectedRevenue": 2459.43
+    },
+    "jd": {
+      "count": 21,
+      "avgCommission": 23.98,
+      "topCategory": "SaaS服务",
+      "avgScore": 86.99,
+      "totalExpectedRevenue": 2237.57
+    },
+    "google": {
+      "count": 15,
+      "avgCommission": 5.21,
+      "topCategory": "数码电子",
+      "avgScore": 58.45,
+      "totalExpectedRevenue": 41.66
+    },
+    "pdd": {
+      "count": 21,
+      "avgCommission": 31.64,
+      "topCategory": "数码电子",
+      "avgScore": 87.53,
+      "totalExpectedRevenue": 2405.29
+    },
+    "douyin": {
+      "count": 21,
+      "avgCommission": 28.87,
+      "topCategory": "数字内容",
+      "avgScore": 85.51,
+      "totalExpectedRevenue": 2071.14
+    },
+    "kuaishou": {
+      "count": 18,
+      "avgCommission": 31.12,
+      "topCategory": "美妆个护",
+      "avgScore": 85.14,
+      "totalExpectedRevenue": 1276.49
+    },
+    "xhs": {
+      "count": 15,
+      "avgCommission": 27.34,
+      "topCategory": "数码电子",
+      "avgScore": 85.17,
+      "totalExpectedRevenue": 1082.8
+    }
+  },
+  "topPicks": [
+    {
+      "id": "tbk-1798090775311-17-w52h7k",
+      "platform": "taobao",
+      "title": "UI/UX设计师就业班 Figma+作品集",
+      "price": 1065.18,
+      "originalPrice": 1406.04,
+      "commissionRate": 39.53,
+      "salesVolume": 8756,
+      "rating": 4.85,
+      "reviewCount": 4585,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/tbk17designcourse/400/300",
+      "link": "https://pub.alimama.com/",
+      "couponAmount": 276,
+      "shopName": "站酷高高手",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 100,
+      "expectedRevenue": 421.07,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金39.53%，预期收益¥421.07",
+      "aiTags": [
+        "taobao",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+8756销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "pdd-1798090776832-15-7yzh0c",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 UI/UX设计师就业班 Figma+作品集",
+      "price": 1324.98,
+      "originalPrice": 2358.46,
+      "commissionRate": 33.84,
+      "salesVolume": 6306,
+      "rating": 4.83,
+      "reviewCount": 9574,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/pdd15designcourse/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 271,
+      "shopName": "拼多多官方",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 100,
+      "expectedRevenue": 448.37,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金33.84%，预期收益¥448.37",
+      "aiTags": [
+        "pdd",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+6306销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "kuaishou-1798090777354-27-2swrrs",
+      "platform": "kuaishou",
+      "title": "快手优选 UI/UX设计师就业班 Figma+作品集",
+      "price": 1065.18,
+      "originalPrice": 1576.47,
+      "commissionRate": 29.46,
+      "salesVolume": 7651,
+      "rating": 4.73,
+      "reviewCount": 13956,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/ks27designcourse/400/300",
+      "link": "https://www.kuaishou.com/",
+      "couponAmount": 177,
+      "shopName": "快手电商",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 99.7,
+      "expectedRevenue": 313.8,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金29.46%，预期收益¥313.8",
+      "aiTags": [
+        "kuaishou",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+7651销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "tbk-1798090775311-33-eosx5g",
+      "platform": "taobao",
+      "title": "UI/UX设计师就业班 Figma+作品集",
+      "price": 1130.13,
+      "originalPrice": 1536.98,
+      "commissionRate": 23.86,
+      "salesVolume": 5363,
+      "rating": 4.83,
+      "reviewCount": 11767,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/tbk33designcourse/400/300",
+      "link": "https://pub.alimama.com/",
+      "couponAmount": 362,
+      "shopName": "站酷高高手",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 98.17,
+      "expectedRevenue": 269.65,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金23.86%，预期收益¥269.65",
+      "aiTags": [
+        "taobao",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+5363销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "tbk-1798090775311-39-1du9dz",
+      "platform": "taobao",
+      "title": "UI/UX设计师就业班 Figma+作品集",
+      "price": 1208.07,
+      "originalPrice": 1800.02,
+      "commissionRate": 23.83,
+      "salesVolume": 4556,
+      "rating": 4.77,
+      "reviewCount": 3687,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/tbk39designcourse/400/300",
+      "link": "https://pub.alimama.com/",
+      "couponAmount": 329,
+      "shopName": "站酷高高手",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 97.65,
+      "expectedRevenue": 287.88,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金23.83%，预期收益¥287.88",
+      "aiTags": [
+        "taobao",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+4556销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "douyin-1798090777090-22-kbzzgf",
+      "platform": "douyin",
+      "title": "抖音爆款 UI/UX设计师就业班 Figma+作品集",
+      "price": 1337.97,
+      "originalPrice": 1980.2,
+      "commissionRate": 29.87,
+      "salesVolume": 2560,
+      "rating": 4.73,
+      "reviewCount": 11293,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/dy22designcourse/400/300",
+      "link": "https://haohuo.jinritemai.com/",
+      "couponAmount": 195,
+      "shopName": "抖音小店",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 97.15,
+      "expectedRevenue": 399.65,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金29.87%，预期收益¥399.65",
+      "aiTags": [
+        "douyin",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+2560销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "jd-1798090776304-20-ttlkx9",
+      "platform": "jd",
+      "title": "京东自营 UI/UX设计师就业班 Figma+作品集",
+      "price": 1688.7,
+      "originalPrice": 2465.5,
+      "commissionRate": 24.6,
+      "salesVolume": 1700,
+      "rating": 4.75,
+      "reviewCount": 5995,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/jd20designcourse/400/300",
+      "link": "https://union.jd.com/",
+      "couponAmount": 311,
+      "shopName": "京东自营",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 96.03,
+      "expectedRevenue": 415.42,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金24.6%，预期收益¥415.42",
+      "aiTags": [
+        "jd",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+1700销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "xhs-1798090777618-0-i31xbe",
+      "platform": "xhs",
+      "title": "小红书种草 空气炸锅家用无油 5.5L大容量 智能预设菜单",
+      "price": 388.22,
+      "originalPrice": 469.75,
+      "commissionRate": 23.27,
+      "salesVolume": 8867,
+      "rating": 4.89,
+      "reviewCount": 4980,
+      "category": "厨房小电",
+      "imageUrl": "https://picsum.photos/seed/xhs0airfryer/400/300",
+      "link": "https://www.xiaohongshu.com/",
+      "couponAmount": 96,
+      "shopName": "小红书蒲公英",
+      "isVirtual": false,
+      "deliveryType": "physical",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 94.56,
+      "expectedRevenue": 90.34,
+      "aiCopy": "爆款推荐｜厨房小电好物，佣金23.27%，预期收益¥90.34",
+      "aiTags": [
+        "xhs",
+        "厨房小电",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+8867销量，转化预期佳",
+      "directionId": "kitchen-appliances"
+    },
+    {
+      "id": "douyin-1798090777090-28-8zg1fj",
+      "platform": "douyin",
+      "title": "抖音爆款 福昕PDF编辑器高级版 永久授权 商务办公",
+      "price": 418.95,
+      "originalPrice": 565.58,
+      "commissionRate": 37.7,
+      "salesVolume": 4417,
+      "rating": 4.75,
+      "reviewCount": 3041,
+      "category": "软件工具",
+      "imageUrl": "https://picsum.photos/seed/dy28pdfeditor/400/300",
+      "link": "https://haohuo.jinritemai.com/",
+      "couponAmount": 97,
+      "shopName": "抖音小店",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 94.33,
+      "expectedRevenue": 157.94,
+      "aiCopy": "爆款推荐｜软件工具好物，佣金37.7%，预期收益¥157.94",
+      "aiTags": [
+        "douyin",
+        "软件工具",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+4417销量，转化预期佳",
+      "directionId": "software-tools"
+    },
+    {
+      "id": "douyin-1798090777089-1-1s32x5",
+      "platform": "douyin",
+      "title": "抖音爆款 Figma专业版 年订阅 UI设计协作",
+      "price": 572.4,
+      "originalPrice": 726.95,
+      "commissionRate": 37.05,
+      "salesVolume": 1975,
+      "rating": 4.84,
+      "reviewCount": 4440,
+      "category": "SaaS服务",
+      "imageUrl": "https://picsum.photos/seed/dy1uidesigntool/400/300",
+      "link": "https://haohuo.jinritemai.com/",
+      "couponAmount": 100,
+      "shopName": "抖音小店",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 93.51,
+      "expectedRevenue": 212.07,
+      "aiCopy": "爆款推荐｜SaaS服务好物，佣金37.05%，预期收益¥212.07",
+      "aiTags": [
+        "douyin",
+        "SaaS服务",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+1975销量，转化预期佳",
+      "directionId": "saas-services"
+    },
+    {
+      "id": "tbk-1798090775311-3-o2sxj5",
+      "platform": "taobao",
+      "title": "Notion Plus个人版 年订阅 笔记知识库",
+      "price": 282.24,
+      "originalPrice": 496.74,
+      "commissionRate": 38.51,
+      "salesVolume": 5539,
+      "rating": 4.81,
+      "reviewCount": 2233,
+      "category": "SaaS服务",
+      "imageUrl": "https://picsum.photos/seed/tbk3notessaas/400/300",
+      "link": "https://pub.alimama.com/",
+      "couponAmount": 78,
+      "shopName": "Notion中国",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 93.48,
+      "expectedRevenue": 108.69,
+      "aiCopy": "爆款推荐｜SaaS服务好物，佣金38.51%，预期收益¥108.69",
+      "aiTags": [
+        "taobao",
+        "SaaS服务",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+5539销量，转化预期佳",
+      "directionId": "saas-services"
+    },
+    {
+      "id": "pdd-1798090776832-33-ju5wdb",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 福昕PDF编辑器高级版 永久授权 商务办公",
+      "price": 303.24,
+      "originalPrice": 448.8,
+      "commissionRate": 47.52,
+      "salesVolume": 4605,
+      "rating": 4.55,
+      "reviewCount": 6466,
+      "category": "软件工具",
+      "imageUrl": "https://picsum.photos/seed/pdd33pdfeditor/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 79,
+      "shopName": "拼多多官方",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 93,
+      "expectedRevenue": 144.1,
+      "aiCopy": "爆款推荐｜软件工具好物，佣金47.52%，预期收益¥144.1",
+      "aiTags": [
+        "pdd",
+        "软件工具",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+4605销量，转化预期佳",
+      "directionId": "software-tools"
+    },
+    {
+      "id": "jd-1798090776304-25-qecqgh",
+      "platform": "jd",
+      "title": "京东自营 Figma专业版 年订阅 UI设计协作",
+      "price": 534.6,
+      "originalPrice": 662.9,
+      "commissionRate": 34.14,
+      "salesVolume": 6052,
+      "rating": 4.91,
+      "reviewCount": 6802,
+      "category": "SaaS服务",
+      "imageUrl": "https://picsum.photos/seed/jd25uidesigntool/400/300",
+      "link": "https://union.jd.com/",
+      "couponAmount": 54,
+      "shopName": "京东自营",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 92.77,
+      "expectedRevenue": 182.51,
+      "aiCopy": "爆款推荐｜SaaS服务好物，佣金34.14%，预期收益¥182.51",
+      "aiTags": [
+        "jd",
+        "SaaS服务",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+6052销量，转化预期佳",
+      "directionId": "saas-services"
+    },
+    {
+      "id": "douyin-1798090777090-31-fg11q3",
+      "platform": "douyin",
+      "title": "抖音爆款 京东PLUS会员年卡 京豆+免邮+专属价",
+      "price": 154.96,
+      "originalPrice": 199.9,
+      "commissionRate": 37.5,
+      "salesVolume": 38218,
+      "rating": 4.99,
+      "reviewCount": 17791,
+      "category": "会员点卡",
+      "imageUrl": "https://picsum.photos/seed/dy31membershipcard/400/300",
+      "link": "https://haohuo.jinritemai.com/",
+      "couponAmount": 49,
+      "shopName": "抖音小店",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 92.67,
+      "expectedRevenue": 58.11,
+      "aiCopy": "爆款推荐｜会员点卡好物，佣金37.5%，预期收益¥58.11",
+      "aiTags": [
+        "douyin",
+        "会员点卡",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+38218销量，转化预期佳",
+      "directionId": "membership-cards"
+    },
+    {
+      "id": "jd-1798090776304-1-cdfsv9",
+      "platform": "jd",
+      "title": "京东自营 福昕PDF编辑器高级版 永久授权 商务办公",
+      "price": 414.96,
+      "originalPrice": 510.4,
+      "commissionRate": 35.62,
+      "salesVolume": 3761,
+      "rating": 4.57,
+      "reviewCount": 6506,
+      "category": "软件工具",
+      "imageUrl": "https://picsum.photos/seed/jd1pdfeditor/400/300",
+      "link": "https://union.jd.com/",
+      "couponAmount": 118,
+      "shopName": "京东自营",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 92.52,
+      "expectedRevenue": 147.81,
+      "aiCopy": "爆款推荐｜软件工具好物，佣金35.62%，预期收益¥147.81",
+      "aiTags": [
+        "jd",
+        "软件工具",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+3761销量，转化预期佳",
+      "directionId": "software-tools"
+    },
+    {
+      "id": "pdd-1798090776832-29-kdwx1l",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 智能手表运动健康监测 心率血氧 GPS 长续航",
+      "price": 449.82,
+      "originalPrice": 773.69,
+      "commissionRate": 24.15,
+      "salesVolume": 3401,
+      "rating": 4.8,
+      "reviewCount": 5739,
+      "category": "数码电子",
+      "imageUrl": "https://picsum.photos/seed/pdd29smartwatch/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 89,
+      "shopName": "拼多多官方",
+      "isVirtual": false,
+      "deliveryType": "physical",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 91.73,
+      "expectedRevenue": 108.63,
+      "aiCopy": "爆款推荐｜数码电子好物，佣金24.15%，预期收益¥108.63",
+      "aiTags": [
+        "pdd",
+        "数码电子",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+3401销量，转化预期佳",
+      "directionId": "digital-electronics"
+    },
+    {
+      "id": "kuaishou-1798090777353-3-unfmp8",
+      "platform": "kuaishou",
+      "title": "快手优选 4K视频素材包200GB 短视频剪辑商用授权",
+      "price": 325.91,
+      "originalPrice": 443.24,
+      "commissionRate": 44.29,
+      "salesVolume": 3719,
+      "rating": 4.73,
+      "reviewCount": 9719,
+      "category": "数字内容",
+      "imageUrl": "https://picsum.photos/seed/ks3videofootage/400/300",
+      "link": "https://www.kuaishou.com/",
+      "couponAmount": 67,
+      "shopName": "快手电商",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 91.56,
+      "expectedRevenue": 144.35,
+      "aiCopy": "爆款推荐｜数字内容好物，佣金44.29%，预期收益¥144.35",
+      "aiTags": [
+        "kuaishou",
+        "数字内容",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+3719销量，转化预期佳",
+      "directionId": "digital-content"
+    },
+    {
+      "id": "amz-1798090774333-14-mxhud0",
+      "platform": "amazon",
+      "title": "UI/UX设计师就业班 Figma+作品集",
+      "price": 187.63,
+      "originalPrice": 230.78,
+      "commissionRate": 31.82,
+      "salesVolume": 7555,
+      "rating": 4.82,
+      "reviewCount": 4947,
+      "category": "在线课程",
+      "imageUrl": "https://picsum.photos/seed/amz14designcourse/400/300",
+      "link": "https://www.amazon.com/",
+      "couponAmount": 216,
+      "shopName": "Amazon",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 91.52,
+      "expectedRevenue": 59.7,
+      "aiCopy": "爆款推荐｜在线课程好物，佣金31.82%，预期收益$59.7",
+      "aiTags": [
+        "amazon",
+        "在线课程",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+7555销量，转化预期佳",
+      "directionId": "online-courses"
+    },
+    {
+      "id": "pdd-1798090776832-14-rjcinj",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 智能手表运动健康监测 心率血氧 GPS 长续航",
+      "price": 445.23,
+      "originalPrice": 596.61,
+      "commissionRate": 27.67,
+      "salesVolume": 2752,
+      "rating": 4.74,
+      "reviewCount": 5122,
+      "category": "数码电子",
+      "imageUrl": "https://picsum.photos/seed/pdd14smartwatch/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 83,
+      "shopName": "拼多多官方",
+      "isVirtual": false,
+      "deliveryType": "physical",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 91.35,
+      "expectedRevenue": 123.2,
+      "aiCopy": "爆款推荐｜数码电子好物，佣金27.67%，预期收益¥123.2",
+      "aiTags": [
+        "pdd",
+        "数码电子",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+2752销量，转化预期佳",
+      "directionId": "digital-electronics"
+    },
+    {
+      "id": "jd-1798090776304-21-bffys5",
+      "platform": "jd",
+      "title": "京东自营 福昕PDF编辑器高级版 永久授权 商务办公",
+      "price": 375.06,
+      "originalPrice": 510.08,
+      "commissionRate": 32.32,
+      "salesVolume": 4390,
+      "rating": 4.62,
+      "reviewCount": 5303,
+      "category": "软件工具",
+      "imageUrl": "https://picsum.photos/seed/jd21pdfeditor/400/300",
+      "link": "https://union.jd.com/",
+      "couponAmount": 69,
+      "shopName": "京东自营",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 91.09,
+      "expectedRevenue": 121.22,
+      "aiCopy": "爆款推荐｜软件工具好物，佣金32.32%，预期收益¥121.22",
+      "aiTags": [
+        "jd",
+        "软件工具",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+4390销量，转化预期佳",
+      "directionId": "software-tools"
+    },
+    {
+      "id": "pdd-1798090776832-30-s2t9ho",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 智能手表运动健康监测 心率血氧 GPS 长续航",
+      "price": 477.36,
+      "originalPrice": 658.76,
+      "commissionRate": 30.02,
+      "salesVolume": 2861,
+      "rating": 4.43,
+      "reviewCount": 5865,
+      "category": "数码电子",
+      "imageUrl": "https://picsum.photos/seed/pdd30smartwatch/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 98,
+      "shopName": "拼多多官方",
+      "isVirtual": false,
+      "deliveryType": "physical",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 90.71,
+      "expectedRevenue": 143.3,
+      "aiCopy": "爆款推荐｜数码电子好物，佣金30.02%，预期收益¥143.3",
+      "aiTags": [
+        "pdd",
+        "数码电子",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+2861销量，转化预期佳",
+      "directionId": "digital-electronics"
+    },
+    {
+      "id": "xhs-1798090777618-3-bw6ruq",
+      "platform": "xhs",
+      "title": "小红书种草 京东PLUS会员年卡 京豆+免邮+专属价",
+      "price": 153.47,
+      "originalPrice": 211.79,
+      "commissionRate": 49.7,
+      "salesVolume": 44351,
+      "rating": 4.83,
+      "reviewCount": 50928,
+      "category": "会员点卡",
+      "imageUrl": "https://picsum.photos/seed/xhs3membershipcard/400/300",
+      "link": "https://www.xiaohongshu.com/",
+      "couponAmount": 32,
+      "shopName": "小红书蒲公英",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 90.38,
+      "expectedRevenue": 76.27,
+      "aiCopy": "爆款推荐｜会员点卡好物，佣金49.7%，预期收益¥76.27",
+      "aiTags": [
+        "xhs",
+        "会员点卡",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+44351销量，转化预期佳",
+      "directionId": "membership-cards"
+    },
+    {
+      "id": "jd-1798090776304-28-f7asxk",
+      "platform": "jd",
+      "title": "京东自营 Figma专业版 年订阅 UI设计协作",
+      "price": 583.2,
+      "originalPrice": 839.81,
+      "commissionRate": 30.9,
+      "salesVolume": 877,
+      "rating": 4.89,
+      "reviewCount": 8507,
+      "category": "SaaS服务",
+      "imageUrl": "https://picsum.photos/seed/jd28uidesigntool/400/300",
+      "link": "https://union.jd.com/",
+      "couponAmount": 92,
+      "shopName": "京东自营",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 90.1,
+      "expectedRevenue": 180.21,
+      "aiCopy": "爆款推荐｜SaaS服务好物，佣金30.9%，预期收益¥180.21",
+      "aiTags": [
+        "jd",
+        "SaaS服务",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+877销量，转化预期佳",
+      "directionId": "saas-services"
+    },
+    {
+      "id": "pdd-1798090776832-13-9b6u6y",
+      "platform": "pdd",
+      "title": "拼多多百亿补贴 Figma专业版 年订阅 UI设计协作",
+      "price": 399.6,
+      "originalPrice": 615.38,
+      "commissionRate": 33.16,
+      "salesVolume": 4317,
+      "rating": 4.82,
+      "reviewCount": 3589,
+      "category": "SaaS服务",
+      "imageUrl": "https://picsum.photos/seed/pdd13uidesigntool/400/300",
+      "link": "https://mobile.yangkeduo.com/",
+      "couponAmount": 56,
+      "shopName": "拼多多官方",
+      "isVirtual": true,
+      "deliveryType": "digital",
+      "meta": {
+        "source": "mock"
+      },
+      "score": 89.89,
+      "expectedRevenue": 132.51,
+      "aiCopy": "爆款推荐｜SaaS服务好物，佣金33.16%，预期收益¥132.51",
+      "aiTags": [
+        "pdd",
+        "SaaS服务",
+        "有券",
+        "精选"
+      ],
+      "reason": "高佣金+4317销量，转化预期佳",
+      "directionId": "saas-services"
+    }
+  ],
+  "totalCount": 153,
+  "avgScore": 82.48,
+  "totalExpectedRevenue": 11896.36
+}
